@@ -25,5 +25,5 @@ Some of the most important properties of this protocol are listed below:
 * IntFrame - an integer (2, 3, 4 or 8 byte integers)
 * IpPortFrame - an [IP address](https://en.wikipedia.org/wiki/IP_address) with a port number. The address can be either an IPv4 an IPv6 address.
 
-**There are more types than this. Need to add them here**
+_**There are more types than this. Need to add them here**_
 
