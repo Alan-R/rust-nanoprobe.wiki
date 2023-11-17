@@ -1,0 +1,1 @@
+This describes how frames are assembled into a packet, and conversely taken from wire format to a sequence of frames.
