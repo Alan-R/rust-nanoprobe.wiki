@@ -14,7 +14,7 @@ Some of the most important properties of this protocol are listed below:
 * Nanoprobes are authenticated using the TOFU (trust on first use) methodology
 * Low level packet format data encoding uses a binary type-length-value (TLV) format.
 
-
+## Protocol Details
 The following sections (wiki pages) describe various aspects of this protocol.
 * [**WireFormat**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-WireFormat) - a frame-level view of the format of packets on the wire.
 * [**Marshalling/DeMarshalling**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-Marshalling-DeMarshalling) - how packets are assembled from frames.
