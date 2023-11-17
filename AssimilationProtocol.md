@@ -8,7 +8,7 @@ This protocol is designed to support an essentially unlimited number of nanoprob
 * Reliable: Requests sent to a nanoprobe must be received unless the nanoprobe restarts.
   Reports from nanoprobes to the CMA must be received unless the nanoprobe restarts.
 * Scalable: the CMA must allow simultaneous communication with all its essentially unlimited number of clients.
-* Secure: Communication must be Confidential, Authenticated, and Authorized .
+* Secure: Communication must be Confidential, Authenticated, and Authorized.
   The commands given to nanoprobes are run under very high levels of privilege, and the results are security-sensitive in many cases.
 * Infrequent: After initial startup, nanoprobes only need to report changes in status, which are designed to be infrequent, commonly not changing for days or months.
 * Quiet on the network: because of the scalability goals, excess verbosity on the network cannot be tolerated.
@@ -23,7 +23,7 @@ The following sections (wiki pages) describe various aspects of this protocol.
 * [**Marshalling/DeMarshalling**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-Marshalling-DeMarshalling) - how packets are assembled from frames.
 * [**Heartbeats**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-Heartbeats) - how heartbeats are used to determine agent (node) death
 * [**ProtocolStateDiagram**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-ProtocolStateDiagram) - the various states that the protocol goes through, including protocol startup, and node death.
-* [**SecurityConsiderations**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-SecurityConsiderations) - how communication is secured
+* [**SecurityConsiderations**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-SecurityConsiderations) - how communication is secured to provide confidentiality, authentication and authorization.
 
 ***
 # Left Over Stuff - dealt with later
