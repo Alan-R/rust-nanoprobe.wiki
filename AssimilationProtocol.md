@@ -1,6 +1,8 @@
 # The Assimilation Communications Protocol
-This protocol was outlined in the [Assimilation Systems blog](http://assimilationsystems.com
-/reliable-no-news-is-good-news-protocol/) back a number of years ago, where it was described a reliable no news is good news (RNNIGN) protocol. An [even earlier article](https://techthoughts.typepad.com/managing_computers/2013/07/assimilation-packet-formats.html) provides details on Assimilation message formats.
+This protocol was outlined in the [Assimilation Systems blog](http://assimilationsystems.com/reliable-no-news-is-good-news-protocol/) 
+xxx
+
+back a number of years ago, where it was described a reliable no news is good news (RNNIGN) protocol. An [even earlier article](https://techthoughts.typepad.com/managing_computers/2013/07/assimilation-packet-formats.html) provides details on Assimilation message formats.
 
 ## General Protocol Characteristics
 Some of the most important properties of this protocol are listed below:
