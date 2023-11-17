@@ -26,7 +26,7 @@ The following sections (wiki pages) describe various aspects of this protocol.
 * [**SecurityConsiderations**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-SecurityConsiderations) - how communication is secured to provide confidentiality, authentication and authorization.
 
 ***
-# Left Over Stuff - dealt with later
+# Left Over Stuff - make sure this is all eventually incorporated into the various sections
 Some of the most important properties of this protocol are listed below:
 * It is authenticated and encrypted using elliptic curve public key cryptography (using libsodium), without relying on an external PKI infrastructure.
 * It is very quiet on the network. An established communication channel can remain idle for weeks at a time with no packets exchanged.
