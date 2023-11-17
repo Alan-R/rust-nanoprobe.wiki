@@ -14,6 +14,14 @@ Some of the most important properties of this protocol are listed below:
 * Nanoprobes are authenticated using the TOFU (trust on first use) methodology
 * Low level packet format data encoding uses a binary type-length-value (TLV) format.
 
+
+The following sections (wiki pages) describe various aspects of this protocol.
+* WireFormat - the format of packets on the wire.
+* Heartbeats - how heartbeats are used to determine agent (node) death
+* ProtocolStateDiagram - the various states that the protocol goes through, including protocol startup
+* SecurityConsiderations - how communication is secured
+
+
 ## TLV frame types
 
 * **SignFrame** - [Digital Signature](https://en.wikipedia.org/wiki/Digital_signature)(optional) - currently not cryptographically secure.  This Frame is not optional.  It indicates the type of signature and provides the signature data.
