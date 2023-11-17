@@ -11,7 +11,7 @@ Some of the most important properties of this protocol are listed below:
 * Packet compression is provided by zlib
 * Uses SHA256 to provide strong guarantees of data integrity.
 * The CMA is authenticated through pre-distributed public keys.
-* Nanoprobes are authenticated using the TOFU (trust on first use) methodology
+* Nanoprobes are authenticated using the [TOFU](https://en.wikipedia.org/wiki/Trust_on_first_use) (trust on first use) methodology
 * Low level packet format data encoding uses a binary type-length-value (TLV) format.
 
 ## Protocol Details
