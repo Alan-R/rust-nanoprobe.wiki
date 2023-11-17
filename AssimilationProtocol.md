@@ -3,6 +3,7 @@ This protocol was outlined in the [Assimilation Systems blog](http://assimilatio
 
 ## General Protocol Characteristics
 _**Need to take a higher level view on why this is necessary at all, and go from there including philosophy, and enough details so that continued reading is encouraged...**_
+
 Some of the most important properties of this protocol are listed below:
 * It is authenticated and encrypted using elliptic curve public key cryptography (using libsodium), without relying on an external PKI infrastructure.
 * It is very quiet on the network. An established communication channel can remain idle for weeks at a time with no packets exchanged.
