@@ -25,7 +25,6 @@ The following sections (wiki pages) describe various aspects of this protocol.
 * [**ProtocolStateDiagram**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-ProtocolStateDiagram) - the various states that the protocol goes through, including protocol startup, and node death.
 * [**SecurityConsiderations**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-SecurityConsiderations) - how communication is secured
 
-
 ***
 # Left Over Stuff - dealt with later
 Some of the most important properties of this protocol are listed below:
