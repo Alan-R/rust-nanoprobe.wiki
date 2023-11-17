@@ -14,7 +14,7 @@ Packets consist of a series of these frames laid out together head-to-tail, with
 
 ## Basic TLV frame types
 
-* **SignFrame** - [Digital Signature](https://en.wikipedia.org/wiki/Digital_signature) (optional) - currently not cryptographically secure.  This Frame is not optional.  It indicates the type of signature and provides the signature data.
+* **SignFrame** - [Digital Signature](https://en.wikipedia.org/wiki/Digital_signature) (**not** optional) - currently not cryptographically secure. It indicates the type of signature and provides the signature data.
 * **CryptFrame** - Encryption Frame (optional)- indicating what type of encryption was used to encrypt the frame.
                    Its content field contains the encryption type, followed by the encrypted data.
                    When marshalling, it consumes all frames past it in the packet, and replaces them with itself (with encrypted content).
