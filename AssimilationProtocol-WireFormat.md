@@ -10,7 +10,7 @@ Type | Length  |Value...
 --|----|-------
 bb|bbbb|b...    
 
-Packets consist of a series of these frames laid out together head-to-tail, without concern for alignment.
+Packets consist of a series of these frames laid out together head-to-tail, without additional padding or concern for alignment.
 
 ## Basic TLV frame types
 
