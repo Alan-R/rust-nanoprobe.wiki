@@ -7,11 +7,8 @@ In the Assimilation TLV protocol, the type field is 2 bytes, the size integer is
 An individual frame, then looks like this on the wire.
 
 `+--+----+--------+
-
 |T | L  |Value...|
-
 |bb|bbbb|b...    |
-
 +--+----+--------+|`
 
 ## TLV frame types
