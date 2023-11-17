@@ -14,7 +14,7 @@ This protocol is designed to support an essentially unlimited number of nanoprob
 * Quiet on the network: because of the scalability goals, excess verbosity on the network cannot be tolerated.
 
 The _infrequent_, _quiet_, and _scalable_ criteria work together to eliminate TCP as the bottom level transport mechanism.
-The reliable criteria implies that raw UDP cannot be used.
+The reliable and secure criteria implies that raw UDP cannot be used by itself.
 As a result, we built a custom protocol on top of UDP, incorporating these criteria.
 
 ## Protocol Details
