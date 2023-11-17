@@ -22,7 +22,7 @@ Packets consist of a series of these frames laid out together head-to-tail, with
 * **CompressFrame** - Compression Frame (optional) - indicating what kind of compression was used to compress the frame.
                       Similar to the CryptFrame, it consumes all frames past itself in the packet, and replaces them with itself.
 
-Only SignFrame is required by the protocol, but these must be the first frames in a packet.
+Only SignFrame is required by the protocol, but these must be the first frames in a packet, and must be present in this order (if they're present).
 Other frames can occur in any order.
 
 * **SeqnoFrame** - a sequence number frame (used by the reliable protocol)
@@ -31,4 +31,6 @@ Other frames can occur in any order.
 * **IntFrame** - an integer (2, 3, 4 or 8 byte integers)
 * **IpPortFrame** - an [IP address](https://en.wikipedia.org/wiki/IP_address) with a port number. The address can be either an IPv4 an IPv6 address.
 
+## Additional Frame Types
+All other frame types are effectively one of these formats with a different FrameType, indicating more specifically how this data is used, while being based one of these basic formats above.
 _**There are more types than this. Need to add them here**_
