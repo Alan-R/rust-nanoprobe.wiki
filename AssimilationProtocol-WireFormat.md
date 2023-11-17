@@ -4,14 +4,14 @@ In the AssimilationProtocol, packets are built from sets of frames, which are th
 Frames are all built as [Type-Length-Value](https://en.wikipedia.org/wiki/Type%E2%80%93length%E2%80%93value) (TLV) frames (similar to LLDP and others).
 Each frame has an integer type, an integer length, and a variable size value, whose format is determined by the frame type.
 In the Assimilation TLV protocol, the type field is 2 bytes, the size integer is 4 bytes (both in network byte order).
-An individual frame, then looks like this on the wire.
+An individual frame, then looks like this on the wire:
 
-`+--+----+--------+
-|T | L  |Value...|
-|bb|bbbb|b...    |
-+--+----+--------+|`
+Type | Length  |Value...
+--|----|-------
+bb|bbbb|b...    
 
-## TLV frame types
+
+## Basic TLV frame types
 
 * **SignFrame** - [Digital Signature](https://en.wikipedia.org/wiki/Digital_signature)(optional) - currently not cryptographically secure.  This Frame is not optional.  It indicates the type of signature and provides the signature data.
 * **CryptFrame** - Encryption Frame (optional)- indicating what type of encryption was used to encrypt the frame.
