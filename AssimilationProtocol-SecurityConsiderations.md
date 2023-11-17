@@ -1,0 +1,1 @@
+This section describes how security is managed and maintained in the AssimilationProtocol
