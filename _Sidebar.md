@@ -1,1 +1,1 @@
-https://github.com/Alan-R/rust-nanoprobe/blob/main/README.md
+[Nanoprobe README](https://github.com/Alan-R/rust-nanoprobe/blob/main/README.md)
