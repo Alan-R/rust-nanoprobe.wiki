@@ -20,6 +20,7 @@ Packets consist of a series of these frames laid out together head-to-tail, with
                    When marshalling, it consumes all frames past it in the packet, and replaces them with itself (with encrypted content).
                    When de-marshalling, it expands the encrypted content into the original set of frames.
 * **CompressFrame** - Compression Frame (optional) - indicating what kind of compression was used to compress the frame.
+                      Similar to the CryptFrame, it consumes all frames past itself in the packet, and replaces them with itself.
 * **SeqnoFrame** - a sequence number frame (used by the reliable protocol)
 * **AddrFrame** - a network address (any one of several types)
 * **CstringFrame** - a NUL-terminated C-style string
