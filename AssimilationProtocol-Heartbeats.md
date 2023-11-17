@@ -1,0 +1,1 @@
+This page describes how heartbeats are sent, received, and how node death is detected.
