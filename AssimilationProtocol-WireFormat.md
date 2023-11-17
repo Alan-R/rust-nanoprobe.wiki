@@ -16,6 +16,9 @@ Packets consist of a series of these frames laid out together head-to-tail, with
 
 * **SignFrame** - [Digital Signature](https://en.wikipedia.org/wiki/Digital_signature) (optional) - currently not cryptographically secure.  This Frame is not optional.  It indicates the type of signature and provides the signature data.
 * **CryptFrame** - Encryption Frame (optional)- indicating what type of encryption was used to encrypt the frame.
+                   Its content field contains the encryption type, followed by the encrypted data.
+                   When marshalling, it consumes all frames past it in the packet, and replaces them by itself (with encrypted content).
+                   When de-marshalling, it expands the encrypted content into the original set of frames.
 * **CompressFrame** - Compression Frame (optional) - indicating what kind of compression was used to compress the frame.
 * **SeqnoFrame** - a sequence number frame (used by the reliable protocol)
 * **AddrFrame** - a network address (any one of several types)
