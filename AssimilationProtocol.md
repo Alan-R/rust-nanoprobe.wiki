@@ -2,7 +2,6 @@
 This protocol was outlined in the [Assimilation Systems blog](http://assimilationsystems.com/reliable-no-news-is-good-news-protocol/) back a number of years ago, where it was described a reliable no news is good news (RNNIGN) protocol. An [even earlier article](https://techthoughts.typepad.com/managing_computers/2013/07/assimilation-packet-formats.html) provides details on Assimilation message formats.
 
 ## General Protocol Characteristics
-_**Need to take a higher level view on why this is necessary at all, and go from there including philosophy, and enough details so that continued reading is encouraged...**_
 
 This protocol is designed to support an essentially unlimited number of nanoprobes (hundreds of thousands or more) connected to a central system - the CMA. This communication must have the following characteristics:
 * Reliable: Requests sent to a nanoprobe must be received unless the nanoprobe restarts.
