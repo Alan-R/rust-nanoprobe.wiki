@@ -17,6 +17,9 @@ The _infrequent_, _quiet_, and _scalable_ criteria work together to eliminate TC
 The _reliable_ and _secure_ criteria implies that raw UDP cannot be used by itself.
 As a result, we built a custom protocol on top of UDP, incorporating these criteria.
 
+As seems clear, these are a daunting and challenging set of criteria.
+The protocol that supports these criteria is detailed in the subsequent section and associated articles.
+
 ## Protocol Details
 The following sections (wiki pages) describe various aspects of this protocol.
 * [**WireFormat**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-WireFormat) - a frame-level view of the format of frames within packets.
