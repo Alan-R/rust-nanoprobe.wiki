@@ -1,0 +1,1 @@
+This page describes the states that the protocol goes through, including connection initialization, and recovery of system outages.
