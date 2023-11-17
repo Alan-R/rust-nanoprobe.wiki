@@ -16,7 +16,7 @@ Some of the most important properties of this protocol are listed below:
 
 ## TLV frame types
 
-* **SignFrame** - [Digital Signature](https://en.wikipedia.org/wiki/Digital_signature) - currently not cryptographically secure.  This Frame is not optional.  It indicates the type of signature and provides the signature data.
+* **SignFrame** - [Digital Signature](https://en.wikipedia.org/wiki/Digital_signature)(optional) - currently not cryptographically secure.  This Frame is not optional.  It indicates the type of signature and provides the signature data.
 * **CryptFrame** - Encryption Frame (optional)- indicating what type of encryption was used to encrypt the frame.
 * **CompressFrame** - Compression Frame (optional) - indicating what kind of compression was used to compress the frame.
 * **SeqnoFrame** - a sequence number frame (used by the reliable protocol)
