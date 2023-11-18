@@ -54,7 +54,8 @@ _**There are more types than this. Need to add them here, or decide to eliminate
 Each of these would have its own JSON schema definition for validation.
 In addition, extra validation of the data is likely warranted.
 
-* Initial nanoprobe configuration (ConfigJSONFrame above)
+* Initial startup nanoprobe information (to CMA)
+* Initial nanoprobe configuration (ConfigJSONFrame above - from CMA)
 * Start sending heartbeats to address (sign them with nanoprobe's private key??) (from CMA)
 * Stop sending heartbeats to address (from CMA)
 * Start expecting heartbeats from address (validate using peer nanoprobe's public key??) (from CMA)
