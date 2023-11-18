@@ -29,8 +29,23 @@ Other frames can occur in any order. Because of the way marshaling works, this m
 * **AddrFrame** - a network address (any one of several types)
 * **CstringFrame** - a NUL-terminated C-style string
 * **IntFrame** - an integer (2, 3, 4 or 8 byte integers)
+* **SeqnoFrame** - an protocol sequence number - consisting of a 64-bit request id, a 32-bit session id, and a 16 bit queue id.
 * **IpPortFrame** - an [IP address](https://en.wikipedia.org/wiki/IP_address) with a port number. The address can be either an IPv4 an IPv6 address.
 
 ## Additional Frame Types
 All other frame types are effectively one of these formats with a different FrameType, indicating more specifically how this data is used, while being based one of these basic formats above.
+* **WallClockFrame** a 64-bit local time in microseconds relative to the UNIX epoch.
+* **IPAddrFrame** an IPv4 or IPv6 address expressed in binary.
+* **MacAddrFrame** a 6 or 8 byte MAC address frame
+* **DiscoverName** the name of a discovery action
+* **DiscoverJSON** Detailed information on a discovery action
+* **JPDiscoverFrame** JSON-formatted output from a discovery process.
+* **ConfigJSONFrame** JSON nanoprobe configuration from the CMA as a NUL-terminated C string.
+* **KeyIDFrame** provides the name of a key id
+* **PubCurve25519PubKeyFrame** Raw bytes of a Curve25519 Public key.
+
+These are most (but not all) of the packets for communication between the CMA and the nanoprobe from the original design.
+In the original design, certain things were sent as individual fields, accompanying JSON,
+when JSON with the appropriate JSON-schema would have been a better choice.
+It would probably be a good idea to rectify that oversight.
 _**There are more types than this. Need to add them here**_
