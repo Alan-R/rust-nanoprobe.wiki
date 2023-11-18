@@ -48,4 +48,4 @@ These are most (but not all) of the packets for communication between the CMA an
 In the original design, certain things were sent as individual fields, accompanying JSON,
 when JSON with the appropriate JSON-schema would have been a better choice.
 It would probably be a good idea to rectify that oversight.
-_**There are more types than this. Need to add them here**_
+_**There are more types than this. Need to add them here, or decide to eliminate them**_
