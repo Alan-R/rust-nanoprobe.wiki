@@ -49,3 +49,18 @@ In the original design, certain things were sent as individual fields, accompany
 when JSON with the appropriate JSON-schema would have been a better choice.
 It would probably be a good idea to rectify that oversight.
 _**There are more types than this. Need to add them here, or decide to eliminate them**_
+
+## Types of JSON messages if things were done like they should be
+Each of these would have its own JSON schema definition for validation.
+* Initial nanoprobe configuration (ConfigJSONFrame above)
+
+* Start sending heartbeats to address (sign them with nanoprobe's private key??)
+* Stop sending heartbeats to address
+* Start expecting heartbeats from address (expect them to be signed by peer nanoprobe's key??)
+* Stop expecting heartbeats from address
+* Initiate Discovery request
+* Terminate Discovery request
+* Discovery result changes
+* Initiate Monitoring request
+* Terminate Monitoring request
+* Monitoring result changes
