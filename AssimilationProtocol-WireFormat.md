@@ -52,15 +52,16 @@ _**There are more types than this. Need to add them here, or decide to eliminate
 
 ## Types of JSON messages if things were done like they should be
 Each of these would have its own JSON schema definition for validation.
-* Initial nanoprobe configuration (ConfigJSONFrame above)
+In addition, extra validation of the data is likely warranted.
 
-* Start sending heartbeats to address (sign them with nanoprobe's private key??)
-* Stop sending heartbeats to address
-* Start expecting heartbeats from address (expect them to be signed by peer nanoprobe's key??)
-* Stop expecting heartbeats from address
-* Initiate Discovery request
-* Terminate Discovery request
-* Discovery result changes
-* Initiate Monitoring request
-* Terminate Monitoring request
-* Monitoring result changes
+* Initial nanoprobe configuration (ConfigJSONFrame above)
+* Start sending heartbeats to address (sign them with nanoprobe's private key??) (from CMA)
+* Stop sending heartbeats to address (from CMA)
+* Start expecting heartbeats from address (validate using peer nanoprobe's public key??) (from CMA)
+* Stop expecting heartbeats from address (from CMA)
+* Initiate Discovery request (from CMA)
+* Terminate Discovery request (from CMA)
+* Discovery result changes (to CMA)
+* Initiate Monitoring request (from CMA)
+* Terminate Monitoring request (from CMA)
+* Monitoring result changes (to CMA)
