@@ -33,7 +33,7 @@ Other frames can occur in any order. Because of the way marshaling works, this m
 * **CstringFrame** - a NUL-terminated C-style string
 * **IntFrame** - an integer (2, 3, 4 or 8 byte integers)
 * **SeqnoFrame** - an protocol sequence number - consisting of a 64-bit request id, a 32-bit session id, and a 16 bit queue id.
-* **IpPortFrame** - an [IP address](https://en.wikipedia.org/wiki/IP_address) with a port number. The address can be either an IPv4 an IPv6 address.
+* **IpPortFrame** - an [IP address](https://en.wikipedia.org/wiki/IP_address) with a port number. The address can be either an IPv4 or an IPv6 address.
 
 ## Additional Frame Types
 All other frame types are effectively one of these formats with a different FrameType, indicating more specifically how this data is used, while being based one of these basic formats above.
