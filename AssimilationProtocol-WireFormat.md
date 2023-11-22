@@ -41,7 +41,7 @@ All other frame types are effectively one of these formats with a different Fram
 * **IPAddrFrame** an IPv4 or IPv6 address expressed in binary.
 * **MacAddrFrame** a 6 or 8 byte MAC address frame
 * **DiscoverName** the name of a discovery action
-* **DiscoverJSON** Detailed information on a discovery action
+* **DiscoverJSON** Detailed information on a discovery action in [JSON](https://en.wikipedia.org/wiki/JSON) format.
 * **JPDiscoverFrame** JSON-formatted output from a discovery process.
 * **ConfigJSONFrame** JSON nanoprobe configuration from the CMA as a NUL-terminated C string.
 * **KeyIDFrame** provides the name of a key id
