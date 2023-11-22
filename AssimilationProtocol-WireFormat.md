@@ -30,7 +30,7 @@ Other frames can occur in any order. Because of the way marshaling works, this m
 
 * **SeqnoFrame** - a sequence number frame (used by the reliable protocol)
 * **AddrFrame** - a network address (any one of several types)
-* **CstringFrame** - a NUL-terminated C-style string
+* **CstringFrame** - a NUL-terminated `C`-style string
 * **IntFrame** - an integer (2, 3, 4 or 8 byte integers)
 * **SeqnoFrame** - an protocol sequence number - consisting of a 64-bit request id, a 32-bit session id, and a 16 bit queue id.
 * **IpPortFrame** - an [IP address](https://en.wikipedia.org/wiki/IP_address) with a port number. The address can be either an IPv4 or an IPv6 address.
@@ -45,7 +45,7 @@ All other frame types are effectively one of these formats with a different Fram
 * **JPDiscoverFrame** JSON-formatted output from a discovery process.
 * **ConfigJSONFrame** JSON nanoprobe configuration from the CMA as a NUL-terminated C string.
 * **KeyIDFrame** provides the name of a key id
-* **PubCurve25519PubKeyFrame** Raw bytes of a Curve25519 Public key.
+* **PubCurve25519PubKeyFrame** Raw bytes of a [Curve25519](https://en.wikipedia.org/wiki/Curve25519) Public key.
 
 These are most (but not all) of the packets for communication between the CMA and the nanoprobe from the original design.
 In the original design, certain things were sent as individual fields, accompanying JSON,
