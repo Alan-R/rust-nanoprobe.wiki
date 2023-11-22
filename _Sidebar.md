@@ -1,2 +1,2 @@
 * [Nanoprobe README](https://github.com/Alan-R/rust-nanoprobe/blob/main/README.md)
-* [Nanoprobe Trello Kanban board](https://trello.com/b/87LI5nCh/nanoprobe-workflow)
+* [Nanoprobe Project board](https://github.com/users/Alan-R/projects/1/views/1?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=65409027) in GitHub
