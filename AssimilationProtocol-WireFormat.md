@@ -1,7 +1,7 @@
 # AssimilationProtocol Frame Formats
 
 In the AssimilationProtocol, packets are built from sets of frames, which are then concatenated to produce packets.
-Frames are all built as [Type-Length-Value](https://en.wikipedia.org/wiki/Type%E2%80%93length%E2%80%93value) (TLV) frames (similar to LLDP and others).
+Frames are all built as [Type-Length-Value](https://en.wikipedia.org/wiki/Type%E2%80%93length%E2%80%93value) (TLV) frames (similar to [LLDP](https://en.wikipedia.org/wiki/Link_Layer_Discovery_Protocol) and others).
 Each frame has an integer type, an integer length, and a variable size value, whose format is determined by the frame type.
 In the Assimilation TLV protocol, the type field is 2 bytes, the size integer is 4 bytes (both in network byte order).
 An individual frame, then looks like this on the wire:
