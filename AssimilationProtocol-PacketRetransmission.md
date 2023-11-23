@@ -1,0 +1,1 @@
+This page will eventually describe how packet retransmission works in the Assimilation protocol, including an explanation of how replay attacks are prevented.
