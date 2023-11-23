@@ -24,7 +24,7 @@ The following sections (wiki pages) describe various aspects of this protocol.
 * [**WireFormat**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-WireFormat) - a frame-level view of the format of frames within packets.
 * [**Marshalling/DeMarshalling**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-Marshalling-DeMarshalling) - how packets are assembled from frames.
 * [**Heartbeats**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-Heartbeats) - how heartbeats are used to determine agent (node) death
-* [**PacketRetransmission](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-PacketRetransmission) - description of how packet retransmision works in the protocol.
+* [**PacketRetransmission**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-PacketRetransmission) - description of how packet retransmision works in the protocol.
 * [**ProtocolStateDiagram**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-ProtocolStateDiagram) - the various states that the protocol goes through, including protocol startup, and node death.
 * [**SecurityConsiderations**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-SecurityConsiderations) - how communication is secured to provide confidentiality, authentication and authorization.
 
