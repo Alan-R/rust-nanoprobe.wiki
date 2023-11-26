@@ -8,7 +8,7 @@ it should be exchanging heartbeats with a particular system.
 Heartbeats are formatted using the AssimilationProtocol wire format, but never have a sequence number frame.
 The "C" heartbeats were not cryptographically signed or encrypted.
 It would be possible for them to be cryptographically signed, or encrypted, though
-encryption would not add value, and would make attacking the keys easier since
+encryption would be a mistake, and would make attacking the keys easier since
 the heartbeats always follow a known pattern and there are lots of them.
 
 Doing it like it was done in the original version seems reasonable, as its more robust
