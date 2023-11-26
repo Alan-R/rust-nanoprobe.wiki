@@ -1,1 +1,1 @@
-This page will eventually describe how packet retransmission works in the Assimilation protocol, including an explanation of how replay attacks are prevented.
+This page will eventually describe how packet retransmission works in the Assimilation protocol, including an explanation of how replay attacks are prevented. The code to do this in `C` can be found in [clientlib/fsprotocol.c](https://github.com/assimilation/assimilation-official/blob/rel_2_dev/clientlib/fsprotocol.c)
