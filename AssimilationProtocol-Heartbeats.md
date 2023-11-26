@@ -5,7 +5,7 @@ Although they are currently symmetric, there is nothing in the nanoprobe design 
 they be symmetric, or that the nanoprobe knows what the topology of the network is, or why
 it should be exchanging heartbeats with a particular system.
 
-Heartbeats are formatted using the AssimilationProtocol wire format.
+Heartbeats are formatted using the AssimilationProtocol wire format, but never have a sequence number frame.
 The "C" heartbeats were not cryptographically signed or encrypted.
 It would be possible for them to be cryptographically signed, or encrypted, though
 encryption would not add value, and would make attacking the keys easier since
