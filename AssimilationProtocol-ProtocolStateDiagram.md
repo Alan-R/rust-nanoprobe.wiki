@@ -89,6 +89,9 @@ SHUT3 | Got OUTDONE input, waiting for CONNSHUT message.
 
 
 ## FSA Next State Diagram
+When writing the Rust code, please reference the code, not this table,
+since it was just copied from the code, and may contain undetected errors.
+
 STATE| START | REQSEND| NAK | REQSHUT | RCVSHUT | ACKTIMEOUT | ALLOUTDONE | SHUT_TO
 ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ----
 NONE | UP | INIT| NONE | NONE | SHUT2 | NONE | NONE | NONE
@@ -97,3 +100,7 @@ UP | UP | UP| NONE | SHUT1 | SHUT2 | UP | UP | UP
 SHUT1 | SHUT1 | SHUT1 | NONE | SHUT1 |  SHUT2 | NONE | SHUT3 | NONE
 SHUT2 | SHUT2 | SHUT2 | NONE | SHUT2 | SHUT2 | NONE | NONE | NONE
 SHUT3 | SHUT3 | SHUT3| NONE | SHUT3 | NONE | NONE | SHUT3 | NONE
+
+## FSA Action Diagram
+For the FSA action diagram, please consult the code, as this is a rather complex table,
+with many entries having multiple actions.
