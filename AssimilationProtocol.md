@@ -1,5 +1,5 @@
 # The Assimilation Communications Protocol
-This protocol was outlined in the [Assimilation Systems blog](http://assimilationsystems.com/reliable-no-news-is-good-news-protocol/) back a number of years ago, where it was described a reliable no news is good news (RNNIGN) protocol. An [even earlier article](https://techthoughts.typepad.com/managing_computers/2013/07/assimilation-packet-formats.html) provides details on Assimilation message formats.
+This protocol was outlined in the [Assimilation Systems blog](http://assimilationsystems.com/reliable-no-news-is-good-news-protocol/) several years ago, where it was described as a reliable no news is good news (RNNIGN) protocol. An [even earlier article](https://techthoughts.typepad.com/managing_computers/2013/07/assimilation-packet-formats.html) provides details on Assimilation message formats.
 
 ## General Protocol Characteristics
 
@@ -16,7 +16,6 @@ The _infrequent_, _quiet_, and _scalable_ criteria work together to eliminate TC
 The _reliable_ and _secure_ criteria implies that raw UDP cannot be used by itself.
 As a result, we built a custom protocol on top of UDP, incorporating these criteria.
 
-As seems clear, these are a daunting and challenging set of criteria.
 The protocol that supports these criteria is detailed in the subsequent section and associated articles.
 
 ## Protocol Details
@@ -25,7 +24,7 @@ The following sections (wiki pages) describe various aspects of this protocol.
 * [**Marshalling/DeMarshalling**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-Marshalling-DeMarshalling) - how packets are assembled from frames.
 * [**Heartbeats**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-Heartbeats) - how heartbeats are used to determine agent (node) death
 * [**PacketRetransmission**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-PacketRetransmission) - description of how packet retransmision works in the protocol.
-* [**ProtocolStateDiagram**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-ProtocolStateDiagram) - the various states that the protocol goes through, including protocol startup, and node death.
+* [**ProtocolStateDiagram**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-ProtocolStateDiagram) - the various states that the protocol goes through, including protocol startup and node death.
 * [**SecurityConsiderations**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-SecurityConsiderations) - how communication is secured to provide confidentiality, authentication and authorization.
 
 ***
