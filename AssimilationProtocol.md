@@ -28,7 +28,8 @@ The following sections (wiki pages) describe various aspects of this protocol.
 * [**SecurityConsiderations**](https://github.com/Alan-R/rust-nanoprobe/wiki/AssimilationProtocol-SecurityConsiderations) - how communication is secured to provide confidentiality, authentication and authorization.
 
 ***
-# Left Over Stuff - make sure this is all eventually incorporated into the various sections
+# Left Over Stuff
+(Make sure this is all eventually incorporated into the various sections)
 Some of the most important properties of this protocol are listed below:
 
 * Nanoprobe death is detected by a unique _O(1)_ heartbeat system.
